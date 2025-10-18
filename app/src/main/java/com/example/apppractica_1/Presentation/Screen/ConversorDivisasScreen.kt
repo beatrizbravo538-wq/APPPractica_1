@@ -28,7 +28,7 @@ import androidx.compose.ui.unit.dp
 import androidx.navigation.NavController
 import java.text.DecimalFormat
 
-// Definimos las opciones de conversión para evitar errores de tipeo
+// Definimos las opciones  de conversión para evitar errores de tipeo
 private const val USD_TO_PEN = "USD a PEN"
 private const val PEN_TO_USD = "PEN a USD"
 
